@@ -56,7 +56,13 @@
   .pf [data-shown] .margin-note-text { opacity: 1; }
   .pf [data-shown] .margin-note-arrow path { stroke-dashoffset: 0; }
 }
+/* The type column is only 120px wide here, so the note wraps inside it and the arrow has no room. */
+@media (max-width: 900px) {
+  .pf .margin-note { width: auto; max-width: 100%; margin-top: 12px; font-size: 20px; transform: rotate(-3deg); }
+  .pf .margin-note-arrow { display: none; }
+}
 @media (max-width: 600px) {
-  .pf .margin-note { margin-top: 10px; }
-  .pf .margin-note-arrow { transform: rotate(105deg) scale(.7); top: 0; left: calc(100% - 8px); }
+  .pf .margin-note { margin-top: 10px; margin-bottom: 18px; width: max-content; font-size: 23px; transform: rotate(-4deg); }
+  /* Sits under the note's first words and points down at the title. */
+  .pf .margin-note-arrow { display: block; left: 58px; top: calc(100% - 6px); transform: rotate(100deg) scale(.62); transform-origin: left top; }
 }
