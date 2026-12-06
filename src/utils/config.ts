@@ -7,8 +7,8 @@ export const config = {
   social: {
     linkedin: 'https://www.linkedin.com/in/dev-yashmathur/',
     github: 'https://github.com/dev-yashmathur',
-    instagram: 'https://www.instagram.com/dev_yashmathur/', // TODO: Add Instagram link
-    youtube: 'https://www.youtube.com/@dev.yashmathur', // TODO: Add YouTube link
+    instagram: 'https://www.instagram.com/dev_yashmathur/',
+    youtube: 'https://www.youtube.com/@dev.yashmathur',
     booking: 'https://calendar.app.google/rSso29B2WexHvkiFA',
   },
   taglines: [

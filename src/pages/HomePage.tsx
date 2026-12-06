@@ -2,7 +2,7 @@ import { useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { config } from '../utils/config';
 import { projects } from '../data/projects';
-import { demoArticles } from '../components/Articles/ArticleMagazineStand';
+import { demoArticles } from '../data/articles';
 import portrait from '../assets/images/portrait.webp';
 import shortsGoneShot from '../assets/images/ShortsGone/after.webp';
 import TagIcon from '../components/SiteShell/TagIcon';
@@ -66,11 +66,19 @@ const projectWork = projects.map(p => ({
 
 const workItems: WorkItem[] = [
   {
+    type: 'Professional / AI Analytics',
+    branch: false,
+    title: 'AI ROI',
+    body: 'Built the system that ingests AI tool usage and spend data from multiple sources and turns it into the numbers engineering leaders budget with: recoverable spend, cost per PR, seat utilization and model mix, broken down by team and tool.',
+    note: "the one I'm proudest of",
+    tags: ['Data ingestion', 'AI ROI', 'Analytics', 'AI tooling'],
+    meta: <>Hivel · 2026<br />Production</>,
+  },
+  {
     type: 'Professional / Developer Tools',
     branch: false,
     title: 'Marco — Code Review',
     body: <>A code review tool that checks changes against an understanding of your entire codebase and prioritizes the suggestions that matter, not noise that gets ignored. Suggestion acceptance rate: <CountUp to={50} />–<CountUp to={70} />%+.</>,
-    note: "the one I'm proudest of",
     tags: ['Code review', 'Codebase context', 'AI', 'Developer tools'],
     meta: <>Hivel · 2026<br />Production</>,
   },
@@ -115,6 +123,7 @@ const workItems: WorkItem[] = [
 
 // Trunk (professional) entries interleaved with product branches.
 const workOrder = [
+  'AI ROI',
   'Marco',
   'Enterprise knowledge search',
   'Portée',
@@ -212,7 +221,7 @@ const approachCopy = [
 
 const external = { target: '_blank', rel: 'noopener noreferrer' } as const;
 
-const featured = ['Marco', 'Enterprise knowledge search', 'Portée', 'Bench', 'Feedback-driven document intelligence'];
+const featured = ['AI ROI', 'Marco', 'Enterprise knowledge search', 'Portée', 'Bench', 'Feedback-driven document intelligence'];
 const isFeatured = (title: string) => featured.some(f => title.startsWith(f));
 
 const stagger = (i: number) => ({ '--d': `${i * 70}ms` }) as React.CSSProperties;
@@ -396,7 +405,7 @@ const HomePage: React.FC = () => {
               <div className="section-number">06 / TESTIMONIALS<Hash value="5c3b7f2" /></div>
               <div>
                 <h2>What people<br />I've worked with say.</h2>
-                <p className="section-intro">Three strong recommendations here; keep the full LinkedIn collection one click away.</p>
+                <p className="section-intro">Words from the people I've worked with. The full collection is on LinkedIn.</p>
               </div>
             </div>
             <div className="testimonial-grid">
